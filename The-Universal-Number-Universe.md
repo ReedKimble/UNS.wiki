@@ -1,13 +1,5 @@
 # **The Universal Number Universe — Microstates, Measure, and Normalization**
 
-*(Wiki Page 2 in the UNS Core Concept Series)*
-
-It continues the narrative voice and conceptual depth of the Introduction while moving one layer deeper into the formal foundations.
-
----
-
-# **The Universal Number Universe**
-
 ### *Microstates, Measure, and Normalization*
 
 In the previous page, we introduced the idea that a UNS number is not a single value, but a **distribution of values across microstates**.
