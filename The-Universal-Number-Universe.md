@@ -1,6 +1,4 @@
-# **The Universal Number Universe — Microstates, Measure, and Normalization**
-
-### *Microstates, Measure, and Normalization*
+# *Microstates, Measure, and Normalization*
 
 In the previous page, we introduced the idea that a UNS number is not a single value, but a **distribution of values across microstates**.
 This page explains *where* those microstates live, *how* they are organized, and *why* normalization is one of the foundational laws of UNS.
