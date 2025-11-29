@@ -31,9 +31,10 @@ This workflow ensures:
 
 Open your LLM and paste (or upload):
 
-- `UNS_Module_9_Machine_First.md`
-- `UNS_Runtime32_Spec.md`
-- Any additional UNS docs from the `Runtime/` folder (observables, masks, cancellation, mix/merge behavior, Q16.16 rules)
+- [UNS_Runtime32_Spec.json](https://github.com/ReedKimble/UNS/blob/main/Runtime/Specification/UNS_Runtime32_Spec.json)
+- [UNS_Runtime32_Spec.md](https://github.com/ReedKimble/UNS/blob/main/Runtime/Specification/UNS_Runtime32_Spec.md)
+- [UNS_Model_VM_Implementation.md](https://github.com/ReedKimble/UNS/blob/main/Runtime/Implementation/UNS_Model_VM_Implementation.md)
+- [UNS_Module_9_Machine_First.md](https://github.com/ReedKimble/UNS/blob/main/Runtime/Implementation/UNS_Module_9_Machine_First.md)
 
 You may simply tell your LLM:
 
